@@ -1,0 +1,45 @@
+h1{
+    font-size: 40px;
+    color:brown;
+background-color: rgb(192, 7, 192);
+border: 10px solid rgb(58, 46, 46);
+width: 300px;
+height: 150px;
+}
+h2{
+    color:blue;
+}
+h3{
+    color:blueviolet;
+}
+h4{
+    color:rgb(6, 18, 184);
+}
+#cabecera3{
+    color:rgb(182, 238, 30);
+}
+.text-coral{
+
+    color:coral;
+}
+body{
+    background-color: lightblue;
+}
+.text-center{
+text-align: center;
+}
+.text-left{
+    text-align: left;
+}
+.text-right{
+    text-align : right
+}
+.text-justify{
+    text-align: justify;
+}
+p{
+    margin: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}

@@ -1,0 +1,30 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #6bddff;
+      color: #3f3f3f;
+    }
+    nav {
+      background-color: #062d83;
+      color: rgb(0, 0, 0);
+      padding: 10px;
+      text-align: center;
+    }
+
+  footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #2f70b1;
+      color: rgb(251, 255, 0);
+      margin-top: 40px;
+    }
+    selector {
+  margin: top right bottom left;
+}
+ .centrado {
+    text-align: center;
+}
+div {
+  margin: 50px; /* agrega 50 píxeles de margen en los cuatro lados */
+}
